@@ -1,0 +1,12 @@
+{
+  "name": "email-validator",
+  "version": "1.0.0",
+  "description": "Email validation with Lodash optimization",
+  "main": "emailValidatorOptimized.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}
